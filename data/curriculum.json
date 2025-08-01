@@ -1,0 +1,291 @@
+{
+  "subjects": {
+    "math": {
+      "name_en": "Mathematics",
+      "name_hi": "गणित",
+      "description_en": "Learn fundamental mathematical concepts and problem-solving skills",
+      "description_hi": "मूलभूत गणितीय अवधारणाओं और समस्या-समाधान कौशल सीखें",
+      "topics": [
+        {
+          "id": "basic_numbers",
+          "title_en": "Basic Numbers",
+          "title_hi": "मूलभूत संख्याएं",
+          "content_en": "Numbers are the foundation of mathematics. Let's start with understanding what numbers are and how we use them in everyday life.\n\nNumbers help us count objects, measure quantities, and solve problems. The most basic numbers are called natural numbers: 1, 2, 3, 4, 5, and so on.\n\nKey concepts:\n- Counting numbers (1, 2, 3, ...)\n- Zero (0) - represents nothing\n- Place value - ones, tens, hundreds\n- Comparing numbers using >, <, =\n\nPractice counting objects around you and identifying which number is bigger or smaller.",
+          "content_hi": "संख्याएं गणित की आधारशिला हैं। आइए समझते हैं कि संख्याएं क्या हैं और हम इन्हें दैनिक जीवन में कैसे उपयोग करते हैं।\n\nसंख्याएं हमें वस्तुओं को गिनने, मात्राओं को मापने और समस्याओं को हल करने में मदद करती हैं। सबसे बुनियादी संख्याओं को प्राकृतिक संख्याएं कहते हैं: 1, 2, 3, 4, 5, और इसी तरह आगे।\n\nमुख्य अवधारणाएं:\n- गिनती की संख्याएं (1, 2, 3, ...)\n- शून्य (0) - कुछ भी नहीं दर्शाता\n- स्थानीय मान - इकाई, दहाई, सैकड़ा\n- संख्याओं की तुलना >, <, = का उपयोग करके\n\nअपने आसपास की वस्तुओं को गिनने का अभ्यास करें और पहचानें कि कौन सी संख्या बड़ी या छोटी है।",
+          "difficulty_level": 1,
+          "estimated_duration": 15,
+          "dependencies": [],
+          "questions": [
+            {
+              "question_en": "Which number comes after 7?",
+              "question_hi": "7 के बाद कौन सी संख्या आती है?",
+              "options": ["6", "8", "9", "5"],
+              "answer": "8",
+              "explanation_en": "When counting forward, 8 comes after 7.",
+              "explanation_hi": "आगे गिनती करते समय, 7 के बाद 8 आता है।"
+            },
+            {
+              "question_en": "Which number is bigger: 5 or 3?",
+              "question_hi": "कौन सी संख्या बड़ी है: 5 या 3?",
+              "options": ["5", "3", "Both are same", "Cannot tell"],
+              "answer": "5",
+              "explanation_en": "5 is greater than 3 because it comes later in the counting sequence.",
+              "explanation_hi": "5, 3 से बड़ा है क्योंकि यह गिनती के क्रम में बाद में आता है।"
+            },
+            {
+              "question_en": "What number represents 'nothing'?",
+              "question_hi": "'कुछ भी नहीं' को कौन सी संख्या दर्शाती है?",
+              "options": ["1", "0", "10", "-1"],
+              "answer": "0",
+              "explanation_en": "Zero (0) represents nothing or empty.",
+              "explanation_hi": "शून्य (0) कुछ भी नहीं या खाली को दर्शाता है।"
+            }
+          ]
+        },
+        {
+          "id": "addition_basics",
+          "title_en": "Addition Basics",
+          "title_hi": "जोड़ की मूल बातें",
+          "content_en": "Addition is combining two or more numbers to get a total sum. It's one of the four basic operations in mathematics.\n\nWhen we add numbers, we're essentially counting forward. For example:\n- 3 + 2 = 5 (start with 3, count 2 more: 4, 5)\n- 5 + 4 = 9 (start with 5, count 4 more: 6, 7, 8, 9)\n\nKey concepts:\n- Addition symbol (+)\n- Sum or total (the answer)\n- Addends (numbers being added)\n- Commutative property: 3 + 2 = 2 + 3\n\nPractice with objects like toys, fruits, or stones to visualize addition.",
+          "content_hi": "जोड़ का मतलब है दो या अधिक संख्याओं को मिलाकर कुल योग निकालना। यह गणित की चार बुनियादी क्रियाओं में से एक है।\n\nजब हम संख्याओं को जोड़ते हैं, तो हम वास्तव में आगे की ओर गिनती करते हैं। उदाहरण:\n- 3 + 2 = 5 (3 से शुरू करें, 2 और गिनें: 4, 5)\n- 5 + 4 = 9 (5 से शुरू करें, 4 और गिनें: 6, 7, 8, 9)\n\nमुख्य अवधारणाएं:\n- जोड़ का चिह्न (+)\n- योग या कुल (उत्तर)\n- जोड़े जाने वाली संख्याएं\n- क्रमविनिमेय गुण: 3 + 2 = 2 + 3\n\nजोड़ को समझने के लिए खिलौने, फल या पत्थरों जैसी वस्तुओं के साथ अभ्यास करें।",
+          "difficulty_level": 2,
+          "estimated_duration": 20,
+          "dependencies": ["basic_numbers"],
+          "questions": [
+            {
+              "question_en": "What is 4 + 3?",
+              "question_hi": "4 + 3 क्या है?",
+              "options": ["6", "7", "8", "5"],
+              "answer": "7",
+              "explanation_en": "When you add 4 and 3, you get 7.",
+              "explanation_hi": "जब आप 4 और 3 जोड़ते हैं, तो 7 मिलता है।"
+            },
+            {
+              "question_en": "If you have 2 apples and get 5 more, how many do you have?",
+              "question_hi": "यदि आपके पास 2 सेब हैं और 5 और मिलते हैं, तो कुल कितने हैं?",
+              "options": ["6", "7", "8", "5"],
+              "answer": "7",
+              "explanation_en": "2 + 5 = 7 apples in total.",
+              "explanation_hi": "2 + 5 = कुल 7 सेब।"
+            },
+            {
+              "question_en": "What is the sum of 6 + 0?",
+              "question_hi": "6 + 0 का योग क्या है?",
+              "options": ["6", "0", "60", "66"],
+              "answer": "6",
+              "explanation_en": "Adding zero to any number gives the same number.",
+              "explanation_hi": "किसी भी संख्या में शून्य जोड़ने से वही संख्या मिलती है।"
+            }
+          ]
+        },
+        {
+          "id": "subtraction_basics",
+          "title_en": "Subtraction Basics",
+          "title_hi": "घटाने की मूल बातें",
+          "content_en": "Subtraction is taking away one number from another to find the difference. It's the opposite of addition.\n\nWhen we subtract, we're counting backward or removing objects. For example:\n- 7 - 3 = 4 (start with 7, take away 3, left with 4)\n- 10 - 6 = 4 (start with 10, take away 6, left with 4)\n\nKey concepts:\n- Subtraction symbol (-)\n- Difference (the answer)\n- Minuend (number we subtract from)\n- Subtrahend (number we subtract)\n\nUse physical objects to practice taking away and counting what remains.",
+          "content_hi": "घटाना एक संख्या से दूसरी संख्या को निकालकर अंतर ज्ञात करना है। यह जोड़ने के विपरीत है।\n\nजब हम घटाते हैं, तो हम पीछे की ओर गिनती करते हैं या वस्तुओं को हटाते हैं। उदाहरण:\n- 7 - 3 = 4 (7 से शुरू करें, 3 निकालें, 4 बचे)\n- 10 - 6 = 4 (10 से शुरू करें, 6 निकालें, 4 बचे)\n\nमुख्य अवधारणाएं:\n- घटाने का चिह्न (-)\n- अंतर (उत्तर)\n- घटावध्य (जिससे घटाते हैं)\n- घटाक (जो घटाते हैं)\n\nभौतिक वस्तुओं का उपयोग करके निकालने और बचे हुए की गिनती करने का अभ्यास करें।",
+          "difficulty_level": 2,
+          "estimated_duration": 20,
+          "dependencies": ["basic_numbers", "addition_basics"],
+          "questions": [
+            {
+              "question_en": "What is 8 - 3?",
+              "question_hi": "8 - 3 क्या है?",
+              "options": ["4", "5", "6", "11"],
+              "answer": "5",
+              "explanation_en": "When you subtract 3 from 8, you get 5.",
+              "explanation_hi": "जब आप 8 से 3 घटाते हैं, तो 5 मिलता है।"
+            },
+            {
+              "question_en": "If you have 10 toys and give away 4, how many are left?",
+              "question_hi": "यदि आपके पास 10 खिलौने हैं और 4 दे देते हैं, तो कितने बचे?",
+              "options": ["5", "6", "7", "14"],
+              "answer": "6",
+              "explanation_en": "10 - 4 = 6 toys left.",
+              "explanation_hi": "10 - 4 = 6 खिलौने बचे।"
+            }
+          ]
+        },
+        {
+          "id": "multiplication_intro",
+          "title_en": "Introduction to Multiplication",
+          "title_hi": "गुणा का परिचय",
+          "content_en": "Multiplication is repeated addition. Instead of adding the same number multiple times, we can multiply.\n\nFor example:\n- 3 + 3 + 3 + 3 = 12 is the same as 4 × 3 = 12\n- 2 + 2 + 2 = 6 is the same as 3 × 2 = 6\n\nKey concepts:\n- Multiplication symbol (× or *)\n- Product (the answer)\n- Factors (numbers being multiplied)\n- Multiplication tables\n\nStart by learning the 2, 5, and 10 times tables as they have easy patterns.",
+          "content_hi": "गुणा का अर्थ है बार-बार जोड़ना। एक ही संख्या को कई बार जोड़ने के बजाय, हम गुणा कर सकते हैं।\n\nउदाहरण:\n- 3 + 3 + 3 + 3 = 12 यह 4 × 3 = 12 के समान है\n- 2 + 2 + 2 = 6 यह 3 × 2 = 6 के समान है\n\nमुख्य अवधारणाएं:\n- गुणा का चिह्न (× या *)\n- गुणनफल (उत्तर)\n- गुणनखंड (गुणा की जाने वाली संख्याएं)\n- पहाड़े\n\n2, 5, और 10 के पहाड़े सीखने से शुरुआत करें क्योंकि इनमें आसान पैटर्न हैं।",
+          "difficulty_level": 3,
+          "estimated_duration": 25,
+          "dependencies": ["addition_basics", "subtraction_basics"],
+          "questions": [
+            {
+              "question_en": "What is 3 × 4?",
+              "question_hi": "3 × 4 क्या है?",
+              "options": ["7", "12", "10", "15"],
+              "answer": "12",
+              "explanation_en": "3 × 4 = 3 + 3 + 3 + 3 = 12",
+              "explanation_hi": "3 × 4 = 3 + 3 + 3 + 3 = 12"
+            },
+            {
+              "question_en": "Which is the same as 5 + 5 + 5?",
+              "question_hi": "5 + 5 + 5 के समान क्या है?",
+              "options": ["3 × 5", "5 × 5", "2 × 5", "5 × 3"],
+              "answer": "3 × 5",
+              "explanation_en": "Adding 5 three times is the same as 3 × 5.",
+              "explanation_hi": "5 को तीन बार जोड़ना 3 × 5 के समान है।"
+            }
+          ]
+        }
+      ]
+    },
+    "science": {
+      "name_en": "Science",
+      "name_hi": "विज्ञान",
+      "description_en": "Explore the natural world through observation and experimentation",
+      "description_hi": "प्रेक्षण और प्रयोगों के माध्यम से प्राकृतिक दुनिया का अन्वेषण करें",
+      "topics": [
+        {
+          "id": "living_nonliving",
+          "title_en": "Living and Non-Living Things",
+          "title_hi": "जीवित और निर्जीव वस्तुएं",
+          "content_en": "Everything around us can be classified into two main categories: living things and non-living things.\n\nLiving things:\n- Grow and change\n- Need food, water, and air\n- Can move (plants move slowly)\n- Can reproduce (make babies)\n- Respond to their environment\n\nExamples: Plants, animals, humans, bacteria\n\nNon-living things:\n- Do not grow on their own\n- Do not need food, water, or air\n- Cannot reproduce\n- Do not respond to environment\n\nExamples: Rocks, water, air, toys, buildings\n\nLook around and identify living and non-living things in your environment.",
+          "content_hi": "हमारे आसपास की हर चीज़ को दो मुख्य श्रेणियों में बांटा जा सकता है: जीवित चीज़ें और निर्जीव चीज़ें।\n\nजीवित चीज़ें:\n- बढ़ती और बदलती हैं\n- भोजन, पानी और हवा की जरूरत होती है\n- हिल सकती हैं (पेड़-पौधे धीरे हिलते हैं)\n- प्रजनन कर सकती हैं (बच्चे पैदा कर सकती हैं)\n- अपने वातावरण पर प्रतिक्रिया करती हैं\n\nउदाहरण: पेड़-पौधे, जानवर, इंसान, बैक्टीरिया\n\nनिर्जीव चीज़ें:\n- अपने आप नहीं बढ़तीं\n- भोजन, पानी या हवा की जरूरत नहीं\n- प्रजनन नहीं कर सकतीं\n- वातावरण पर प्रतिक्रिया नहीं करतीं\n\nउदाहरण: पत्थर, पानी, हवा, खिलौने, इमारतें\n\nअपने आसपास देखें और जीवित तथा निर्जीव चीज़ों की पहचान करें।",
+          "difficulty_level": 1,
+          "estimated_duration": 20,
+          "dependencies": [],
+          "questions": [
+            {
+              "question_en": "Which of these is a living thing?",
+              "question_hi": "इनमें से कौन सी जीवित चीज़ है?",
+              "options": ["Tree", "Rock", "Car", "Book"],
+              "answer": "Tree",
+              "explanation_en": "A tree is living because it grows, needs water, and can make seeds.",
+              "explanation_hi": "पेड़ जीवित है क्योंकि यह बढ़ता है, पानी की जरूरत होती है, और बीज बना सकता है।"
+            },
+            {
+              "question_en": "What do all living things need?",
+              "question_hi": "सभी जीवित चीज़ों को क्या चाहिए?",
+              "options": ["Only food", "Food, water, air", "Only water", "Nothing"],
+              "answer": "Food, water, air",
+              "explanation_en": "All living things need food for energy, water to survive, and air to breathe.",
+              "explanation_hi": "सभी जीवित चीज़ों को ऊर्जा के लिए भोजन, जीवित रहने के लिए पानी, और सांस लेने के लिए हवा चाहिए।"
+            }
+          ]
+        },
+        {
+          "id": "plants_parts",
+          "title_en": "Parts of a Plant",
+          "title_hi": "पौधे के अंग",
+          "content_en": "Plants have different parts, and each part has a specific job to help the plant survive and grow.\n\nMain parts of a plant:\n\n1. Roots:\n- Grow underground\n- Absorb water and nutrients from soil\n- Hold the plant firmly in ground\n\n2. Stem:\n- Supports the plant\n- Carries water and nutrients from roots to leaves\n- Holds leaves up toward sunlight\n\n3. Leaves:\n- Make food for the plant using sunlight\n- Take in air (carbon dioxide)\n- Release oxygen for us to breathe\n\n4. Flowers:\n- Make seeds for new plants\n- Attract insects with bright colors\n\n5. Fruits:\n- Protect seeds\n- Help spread seeds to new places\n\nExamine a plant and try to identify all its parts.",
+          "content_hi": "पौधों के अलग-अलग हिस्से होते हैं, और हर हिस्से का एक विशेष काम होता है जो पौधे को जीवित रहने और बढ़ने में मदद करता है।\n\nपौधे के मुख्य अंग:\n\n1. जड़ें:\n- जमीन के नीचे बढ़ती हैं\n- मिट्टी से पानी और पोषक तत्व सोखती हैं\n- पौधे को जमीन में मजबूती से पकड़ती हैं\n\n2. तना:\n- पौधे को सहारा देता है\n- जड़ों से पत्तियों तक पानी और पोषक तत्व पहुंचाता है\n- पत्तियों को धूप की तरफ ऊपर रखता है\n\n3. पत्तियां:\n- धूप का उपयोग करके पौधे के लिए भोजन बनाती हैं\n- हवा (कार्बन डाइऑक्साइड) लेती हैं\n- हमारे सांस लेने के लिए ऑक्सीजन छोड़ती हैं\n\n4. फूल:\n- नए पौधों के लिए बीज बनाते हैं\n- चमकीले रंगों से कीड़ों को आकर्षित करते हैं\n\n5. फल:\n- बीजों की रक्षा करते हैं\n- बीजों को नई जगहों पर फैलाने में मदद करते हैं\n\nकिसी पौधे को देखें और उसके सभी अंगों की पहचान करने की कोशिश करें।",
+          "difficulty_level": 2,
+          "estimated_duration": 25,
+          "dependencies": ["living_nonliving"],
+          "questions": [
+            {
+              "question_en": "Which part of the plant takes in water from soil?",
+              "question_hi": "पौधे का कौन सा हिस्सा मिट्टी से पानी लेता है?",
+              "options": ["Leaves", "Roots", "Flowers", "Fruits"],
+              "answer": "Roots",
+              "explanation_en": "Roots grow underground and absorb water and nutrients from the soil.",
+              "explanation_hi": "जड़ें जमीन के नीचे बढ़ती हैं और मिट्टी से पानी और पोषक तत्व सोखती हैं।"
+            },
+            {
+              "question_en": "What do leaves make for the plant?",
+              "question_hi": "पत्तियां पौधे के लिए क्या बनाती हैं?",
+              "options": ["Water", "Food", "Flowers", "Roots"],
+              "answer": "Food",
+              "explanation_en": "Leaves use sunlight to make food for the plant through photosynthesis.",
+              "explanation_hi": "पत्तियां प्रकाश संश्लेषण के द्वारा धूप का उपयोग करके पौधे के लिए भोजन बनाती हैं।"
+            }
+          ]
+        }
+      ]
+    },
+    "english": {
+      "name_en": "English",
+      "name_hi": "अंग्रेजी",
+      "description_en": "Learn English language fundamentals including alphabet, words, and basic grammar",
+      "description_hi": "वर्णमाला, शब्द और बुनियादी व्याकरण सहित अंग्रेजी भाषा की मूल बातें सीखें",
+      "topics": [
+        {
+          "id": "alphabet_basics",
+          "title_en": "English Alphabet",
+          "title_hi": "अंग्रेजी वर्णमाला",
+          "content_en": "The English alphabet has 26 letters. Each letter has two forms: uppercase (capital) and lowercase (small).\n\nUppercase: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\nLowercase: a b c d e f g h i j k l m n o p q r s t u v w x y z\n\nVowels (स्वर): A, E, I, O, U\nConsonants (व्यंजन): All other letters\n\nEach letter has a sound. Learning these sounds helps us read and speak English words correctly.\n\nPractice writing and saying each letter. Start with vowels as they appear in many words.",
+          "content_hi": "अंग्रेजी वर्णमाला में 26 अक्षर होते हैं। हर अक्षर के दो रूप होते हैं: बड़ा अक्षर (कैपिटल) और छोटा अक्षर।\n\nबड़े अक्षर: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\nछोटे अक्षर: a b c d e f g h i j k l m n o p q r s t u v w x y z\n\nस्वर: A, E, I, O, U\nव्यंजन: बाकी सभी अक्षर\n\nहर अक्षर की एक आवाज़ होती है। इन आवाज़ों को सीखने से हमें अंग्रेजी शब्दों को सही तरीके से पढ़ने और बोलने में मदद मिलती है।\n\nहर अक्षर को लिखने और बोलने का अभ्यास करें। स्वरों से शुरुआत करें क्योंकि ये कई शब्दों में आते हैं।",
+          "difficulty_level": 1,
+          "estimated_duration": 20,
+          "dependencies": [],
+          "questions": [
+            {
+              "question_en": "How many letters are in the English alphabet?",
+              "question_hi": "अंग्रेजी वर्णमाला में कितने अक्षर होते हैं?",
+              "options": ["24", "25", "26", "27"],
+              "answer": "26",
+              "explanation_en": "The English alphabet has exactly 26 letters from A to Z.",
+              "explanation_hi": "अंग्रेजी वर्णमाला में A से Z तक बिल्कुल 26 अक्षर होते हैं।"
+            },
+            {
+              "question_en": "Which of these is a vowel?",
+              "question_hi": "इनमें से कौन सा स्वर है?",
+              "options": ["B", "E", "F", "G"],
+              "answer": "E",
+              "explanation_en": "E is one of the five vowels in English: A, E, I, O, U.",
+              "explanation_hi": "E अंग्रेजी के पांच स्वरों में से एक है: A, E, I, O, U।"
+            }
+          ]
+        },
+        {
+          "id": "simple_words",
+          "title_en": "Simple Words",
+          "title_hi": "सरल शब्द",
+          "content_en": "Now that we know the alphabet, let's learn to make and read simple words.\n\nSimple 3-letter words:\n- CAT (बिल्ली)\n- DOG (कुत्ता) \n- SUN (सूरज)\n- BIG (बड़ा)\n- RUN (दौड़ना)\n\nSimple 4-letter words:\n- BOOK (किताब)\n- BALL (गेंद)\n- TREE (पेड़)\n- BIRD (पक्षी)\n\nTips for reading:\n1. Sound out each letter\n2. Blend the sounds together\n3. Practice with family and friends\n\nStart with words you use every day, like parts of your body (hand, foot) or things at home (door, bed).",
+          "content_hi": "अब जब हमें वर्णमाला आ गई है, आइए सरल शब्द बनाना और पढ़ना सीखते हैं।\n\nसरल 3-अक्षर के शब्द:\n- CAT (बिल्ली)\n- DOG (कुत्ता)\n- SUN (सूरज)\n- BIG (बड़ा)\n- RUN (दौड़ना)\n\nसरल 4-अक्षर के शब्द:\n- BOOK (किताब)\n- BALL (गेंद)\n- TREE (पेड़)\n- BIRD (पक्षी)\n\nपढ़ने के लिए तरीके:\n1. हर अक्षर की आवाज़ निकालें\n2. आवाज़ों को मिलाएं\n3. परिवार और दोस्तों के साथ अभ्यास करें\n\nउन शब्दों से शुरुआत करें जो आप रोज़ इस्तेमाल करते हैं, जैसे शरीर के अंग (hand, foot) या घर की चीज़ें (door, bed)।",
+          "difficulty_level": 2,
+          "estimated_duration": 25,
+          "dependencies": ["alphabet_basics"],
+          "questions": [
+            {
+              "question_en": "Which word means 'बिल्ली'?",
+              "question_hi": "कौन सा शब्द 'बिल्ली' का मतलब है?",
+              "options": ["DOG", "CAT", "BIRD", "FISH"],
+              "answer": "CAT",
+              "explanation_en": "CAT means बिल्ली in Hindi.",
+              "explanation_hi": "CAT का मतलब हिंदी में बिल्ली होता है।"
+            },
+            {
+              "question_en": "How many letters are in the word 'BOOK'?",
+              "question_hi": "'BOOK' शब्द में कितने अक्षर हैं?",
+              "options": ["3", "4", "5", "6"],
+              "answer": "4",
+              "explanation_en": "BOOK has 4 letters: B-O-O-K.",
+              "explanation_hi": "BOOK में 4 अक्षर हैं: B-O-O-K।"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "learning_paths": {
+    "beginner_math": {
+      "name_en": "Beginner Math Path",
+      "name_hi": "शुरुआती गणित पाठ्यक्रम",
+      "description_en": "Start your math journey with basic concepts",
+      "description_hi": "बुनियादी अवधारणाओं के साथ अपनी गणित की यात्रा शुरू करें",
+      "sequence": ["basic_numbers", "addition_basics", "subtraction_basics", "multiplication_intro"]
+    },
+    "science_fundamentals": {
+      "name_en": "Science Fundamentals",
+      "name_hi": "विज्ञान की मूल बातें",
+      "description_en": "Explore basic science concepts about life and nature",
+      "description_hi": "जीवन और प्रकृति के बारे में बुनियादी विज्ञान की अवधारणाओं का अन्वेषण करें",
+      "sequence": ["living_nonliving", "plants_parts"]
+    },
+    "english_foundation": {
+      "name_en": "English Foundation",
+      "name_hi": "अंग्रेजी की नींव",
+      "description_en": "Build strong English language basics",
+      "description_hi": "मजबूत अंग्रेजी भाषा की बुनियाद बनाएं",
+      "sequence": ["alphabet_basics", "simple_words"]
+    }
+  }
+}
